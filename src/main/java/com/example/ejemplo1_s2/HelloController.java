@@ -4,11 +4,22 @@ import javafx.fxml.FXML;
 import javafx.scene.control.Label;
 
 public class HelloController {
-    @FXML
-    private Label welcomeText;
+    public static int sum(int n1, int n2){
+        return n1+n2;
+    }
 
-    @FXML
-    protected void onHelloButtonClick() {
-        welcomeText.setText("Welcome to JavaFX Application!");
+    public static int sub(int n1, int n2){
+        return n1-n2;
+    }
+
+    public static int mul(int n1, int n2){
+        return n1*n2;
+    }
+
+    public static float div(float n1, float n2){
+        if (n2 != 0){
+            return n1 /n2;
+        }
+        return 0;
     }
 }
